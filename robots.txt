@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://endoceanshield.github.io/rainbow-six-siege-callout-2/sitemap.xml
